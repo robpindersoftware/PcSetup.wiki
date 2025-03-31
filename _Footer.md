@@ -1,6 +1,9 @@
 # Pages
-[(PC_Setup)]
-[(MD_Primer)]
+[[PC Setup|PC_Setup]]
+[[MD Primer|MD_Primer]]
 
 #Links
-[ChatGPT|https://chatgpt.com/]
+## AI
+ - [ChatGPT](https://chatgpt.com/)
+ - [Claude](https://claude.ai/new)
+ - [Deepseek](https://chat.deepseek.com/)
