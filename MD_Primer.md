@@ -65,7 +65,7 @@ Use triple backticks (```) before and after a block of code. You can also specif
 
 ```python
 def greet():
-
+  do_something()
 
 
 ---
